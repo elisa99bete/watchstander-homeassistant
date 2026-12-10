@@ -1,0 +1,12 @@
+{
+  "domain": "watchstander",
+  "name": "Watchstander",
+  "codeowners": ["@elisa99bete"],
+  "config_flow": true,
+  "documentation": "https://github.com/elisa99bete/watchstander-homeassistant",
+  "integration_type": "service",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/elisa99bete/watchstander-homeassistant/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

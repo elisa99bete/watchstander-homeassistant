@@ -1,0 +1,49 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Watchstander",
+        "description": "In Watchstander, add a machine for Home Assistant (Settings, Machines) and copy the token it shows. Home Assistant then reports its update entities to the hub. It runs nothing the hub asks.",
+        "data": {
+          "url": "Hub address",
+          "token": "Token"
+        },
+        "data_description": {
+          "url": "The address you open Watchstander at, with http:// and the port.",
+          "token": "The machine's token, shown once when the machine is added in Watchstander (or after New token)."
+        }
+      },
+      "reauth_confirm": {
+        "title": "New token for Watchstander",
+        "description": "The hub at {url} no longer takes the token. In Watchstander, Settings, Machines, press New token on this machine and paste the new one here.",
+        "data": {
+          "token": "Token"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot reach the hub. Check the address, and that the hub is running.",
+      "invalid_auth": "The hub refused the token.",
+      "invalid_url": "Write the whole address, starting with http:// or https://.",
+      "not_a_hub": "Something answers at this address, but it is not a Watchstander hub.",
+      "hub_too_old": "This hub is too old: Home Assistant needs Watchstander 0.27.0 or later.",
+      "unknown": "Unexpected error: see the log."
+    },
+    "abort": {
+      "already_configured": "This hub is already set up.",
+      "reauth_successful": "The new token works."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "hub_connection": {
+        "name": "Hub connection"
+      }
+    },
+    "sensor": {
+      "last_report": {
+        "name": "Last report"
+      }
+    }
+  }
+}
