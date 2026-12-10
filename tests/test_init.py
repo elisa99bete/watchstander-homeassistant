@@ -45,7 +45,7 @@ async def test_asks_with_the_figures_and_reports_every_update_entity(
     assert poll[3]["Authorization"] == "Bearer secret"
 
     report = calls(aioclient_mock, "/api/deckhand/report")[0][2]
-    assert report["deckhandVersion"] == "0.1.1"
+    assert report["deckhandVersion"] == "0.1.2"
     assert report["use"] == FIGURES
     assert report["homeAssistant"]["updates"] == [
         {

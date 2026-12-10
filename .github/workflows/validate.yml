@@ -22,5 +22,3 @@ jobs:
       - uses: hacs/action@main
         with:
           category: integration
-          # No icon in Home Assistant's brands collection yet.
-          ignore: brands

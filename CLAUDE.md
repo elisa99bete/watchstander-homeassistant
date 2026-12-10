@@ -19,6 +19,9 @@ everything as if anyone may read it.
    same piece of work.
 6. **Never commit or push unless asked.** "Save" = commit and push. Work on `main`.
 7. **Bump `version` in `manifest.json`** with every release; the hub shows it as the integration's version.
+8. **The icon is Watchstander's logo** (the hub's `favicon.svg`), drawn as PNG in `custom_components/watchstander/brand/`:
+   `icon.png` 256×256 and `icon@2x.png` 512×512, transparent corners. Home Assistant reads it from there since 2026.3;
+   when the logo changes, draw both again.
 
 ## Testing
 
